@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://customer_scene"]
+
+[ext_resource type="Script" path="res://Scripts/Customer.gd" id="1_customer"]
+
+[node name="Customer" type="CharacterBody3D" unique_id=1]
+script = ExtResource("1_customer")

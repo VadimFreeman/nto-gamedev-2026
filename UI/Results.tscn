@@ -1,0 +1,147 @@
+[gd_scene format=3 uid="uid://br8is4lao166c"]
+
+[node name="Results" type="PopupPanel" unique_id=1]
+oversampling_override = 1.0
+size = Vector2i(600, 550)
+visible = true
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=2]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 596.0
+offset_bottom = 546.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=3]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Panel/VBoxContainer" unique_id=4]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+text = "ИГРА ЗАВЕРШЕНА"
+horizontal_alignment = 1
+
+[node name="StatsContainer" type="VBoxContainer" parent="Panel/VBoxContainer" unique_id=5]
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+
+[node name="StatDay" type="HBoxContainer" parent="Panel/VBoxContainer/StatsContainer" unique_id=6]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="StatDayLabel" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatDay" unique_id=7]
+layout_mode = 2
+text = "Дней прошло:"
+
+[node name="StatDayValue" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatDay" unique_id=8]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+text = "1"
+horizontal_alignment = 1
+
+[node name="StatMoney" type="HBoxContainer" parent="Panel/VBoxContainer/StatsContainer" unique_id=9]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="StatMoneyLabel" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatMoney" unique_id=10]
+layout_mode = 2
+text = "Итоговые деньги:"
+
+[node name="StatMoneyValue" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatMoney" unique_id=11]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+text = "25"
+horizontal_alignment = 1
+
+[node name="StatCustomers" type="HBoxContainer" parent="Panel/VBoxContainer/StatsContainer" unique_id=12]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="StatCustomersLabel" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatCustomers" unique_id=13]
+layout_mode = 2
+text = "Обслужено посетителей:"
+
+[node name="StatCustomersValue" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatCustomers" unique_id=14]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+text = "0"
+horizontal_alignment = 1
+
+[node name="StatTips" type="HBoxContainer" parent="Panel/VBoxContainer/StatsContainer" unique_id=15]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="StatTipsLabel" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatTips" unique_id=16]
+layout_mode = 2
+text = "Чаевые получено:"
+
+[node name="StatTipsValue" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatTips" unique_id=17]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+text = "0"
+horizontal_alignment = 1
+
+[node name="StatCatMood" type="HBoxContainer" parent="Panel/VBoxContainer/StatsContainer" unique_id=18]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="StatCatMoodLabel" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatCatMood" unique_id=19]
+layout_mode = 2
+text = "Финальное настроение Василия:"
+
+[node name="StatCatMoodValue" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatCatMood" unique_id=20]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+text = "70"
+horizontal_alignment = 1
+
+[node name="StatTime" type="HBoxContainer" parent="Panel/VBoxContainer/StatsContainer" unique_id=21]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="StatTimeLabel" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatTime" unique_id=22]
+layout_mode = 2
+text = "Время игры:"
+
+[node name="StatTimeValue" type="Label" parent="Panel/VBoxContainer/StatsContainer/StatTime" unique_id=23]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+text = "0:00"
+horizontal_alignment = 1
+
+[node name="UpgradesContainer" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=24]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="UpgradesLabel" type="Label" parent="Panel/VBoxContainer/UpgradesContainer" unique_id=25]
+layout_mode = 2
+text = "Улучшения:"
+
+[node name="UpgradesValue" type="Label" parent="Panel/VBoxContainer/UpgradesContainer" unique_id=26]
+custom_minimum_size = Vector2(300, 50)
+layout_mode = 2
+text = "—"
+horizontal_alignment = 1
+
+[node name="ButtonsContainer" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=27]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+
+[node name="RestartButton" type="Button" parent="Panel/VBoxContainer/ButtonsContainer" unique_id=28]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+text = "Новая игра"
+
+[node name="MenuButton" type="Button" parent="Panel/VBoxContainer/ButtonsContainer" unique_id=29]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+text = "Главное меню"
+
+[node name="QuitButton" type="Button" parent="Panel/VBoxContainer/ButtonsContainer" unique_id=30]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+text = "Выход"

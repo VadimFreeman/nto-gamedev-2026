@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://shop_scene"]
+
+[ext_resource type="Script" path="res://Scripts/Shop.gd" id="1_shop_script"]
+
+[node name="Shop" type="Control" unique_id=1]
+script = ExtResource("1_shop_script")
+popup_hide_on_parent_hide = false
+size = Vector2(600, 500)
+visible = false
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=2]
+layout_mode = 3
+anchors_preset = 15
+offset_left = 10
+offset_top = 10
+offset_right = -10
+offset_bottom = -10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=3]
+
+[node name="TitleBar" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=4]
+custom_minimum_size = Vector2(0, 50)
+
+[node name="Title" type="Label" parent="Panel/VBoxContainer/TitleBar" unique_id=5]
+text = "МАГАЗИН"
+horizontal_alignment = 1
+theme_override_font_sizes = {"font_size": 32}
+theme_override_colors = {"font_color": Color(1, 0.9, 0.3, 1), "font_outline_color": Color(0.2, 0.1, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="MoneyDisplay" type="Label" parent="Panel/VBoxContainer/TitleBar" unique_id=6]
+text = "💰 25 монет"
+horizontal_alignment = 1
+custom_minimum_size = Vector2(150, 50)
+theme_override_font_sizes = {"font_size": 24}
+theme_override_colors = {"font_color": Color(1, 0.9, 0.2, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="ItemsContainer" type="ScrollContainer" parent="Panel/VBoxContainer" unique_id=7]
+custom_minimum_size = Vector2(0, 350)
+vertical_scroll_mode = 1
+
+[node name="ItemsVBox" type="VBoxContainer" parent="Panel/VBoxContainer/ItemsContainer" unique_id=8]
+custom_minimum_size = Vector2(540, 0)
+
+[node name="CloseBar" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=9]
+custom_minimum_size = Vector2(0, 50)
+
+[node name="CloseButton" type="Button" parent="Panel/VBoxContainer/CloseBar" unique_id=10]
+text = "Закрыть (Tab)"
+custom_minimum_size = Vector2(150, 40)
+theme_override_font_sizes = {"font_size": 20}

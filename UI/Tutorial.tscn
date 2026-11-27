@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://tutorial_scene"]
+
+[node name="Tutorial" type="PopupPanel" unique_id=1]
+popup_hide_on_parent_hide = false
+size = Vector2(700, 550)
+visible = false
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=2]
+layout_mode = 3
+anchors_preset = 15
+offset_left = 10
+offset_top = 10
+offset_right = -10
+offset_bottom = -10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=3]
+
+[node name="Title" type="Label" parent="Panel/VBoxContainer" unique_id=4]
+text = "ОБУЧЕНИЕ"
+horizontal_alignment = 1
+custom_minimum_size = Vector2(0, 60)
+theme_override_font_sizes = {"font_size": 36}
+theme_override_colors = {"font_color": Color(1, 0.9, 0.3, 1), "font_outline_color": Color(0.2, 0.1, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel/VBoxContainer" unique_id=5]
+custom_minimum_size = Vector2(0, 400)
+vertical_scroll_mode = 1
+
+[node name="ContentVBox" type="VBoxContainer" parent="Panel/VBoxContainer/ScrollContainer" unique_id=6]
+custom_minimum_size = Vector2(640, 0)
+
+[node name="Step1" type="PanelContainer" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox" unique_id=7]
+custom_minimum_size = Vector2(0, 120)
+
+[node name="Step1Title" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox/Step1" unique_id=8]
+text = "1. УПРАВЛЕНИЕ"
+horizontal_alignment = 0
+theme_override_font_sizes = {"font_size": 24}
+theme_override_colors = {"font_color": Color(0.4, 0.8, 1, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 1}
+
+[node name="Step1Text" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox/Step1" unique_id=9]
+text = "WASD — движение\nЛКМ — взаимодействие с объектами и людьми\nПКМ — захват/освобождение мыши\nShift — бег\nTab — открыть магазин\nEsc — пауза"
+horizontal_alignment = 0
+theme_override_font_sizes = {"font_size": 18}
+theme_override_colors = {"font_color": Color(0.9, 0.9, 0.9, 1)}
+
+[node name="Step2" type="PanelContainer" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox" unique_id=10]
+custom_minimum_size = Vector2(0, 120)
+
+[node name="Step2Title" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox/Step2" unique_id=11]
+text = "2. ОБСЛУЖИВАНИЕ ПОСЕТИТЕЛЕЙ"
+horizontal_alignment = 0
+theme_override_font_sizes = {"font_size": 24}
+theme_override_colors = {"font_color": Color(0.4, 0.8, 1, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 1}
+
+[node name="Step2Text" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox/Step2" unique_id=12]
+text = "• Нажмите ЛКМ на посетителя с пузырем заказа — вы примете заказ\n• Подойдите к кофемашине (зона приготовления) и нажмите ЛКМ — начнется приготовление\n• Дождитесь готовности (прогресс-бар внизу)\n• Вернитесь к посетителю и нажмите ЛКМ — выдадите напиток\n• Правильный заказ = оплата + чаевые, неправильный = только оплата"
+horizontal_alignment = 0
+theme_override_font_sizes = {"font_size": 18}
+theme_override_colors = {"font_color": Color(0.9, 0.9, 0.9, 1)}
+
+[node name="Step3" type="PanelContainer" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox" unique_id=13]
+custom_minimum_size = Vector2(0, 120)
+
+[node name="Step3Title" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox/Step3" unique_id=14]
+text = "3. ЗАБОТА О ПОНЧИКЕ"
+horizontal_alignment = 0
+theme_override_font_sizes = {"font_size": 24}
+theme_override_colors = {"font_color": Color(0.4, 0.8, 1, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 1}
+
+[node name="Step3Text" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox/Step3" unique_id=15]
+text = "Нажмите ЛКМ на Пончика:\n• Погладить — +15 настроения (бесплатно)\n• Покормить — +25 настроения (требует корма, покупается в магазине)\n• Уложить спать — если куплена лежанка, настроение восстанавливается само\n\nНастроение кота влияет на чаевые: хорошее настроение = больше чаевых!"
+horizontal_alignment = 0
+theme_override_font_sizes = {"font_size": 18}
+theme_override_colors = {"font_color": Color(0.9, 0.9, 0.9, 1)}
+
+[node name="Step4" type="PanelContainer" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox" unique_id=16]
+custom_minimum_size = Vector2(0, 120)
+
+[node name="Step4Title" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox/Step4" unique_id=17]
+text = "4. ЭКОНОМИКА И МАГАЗИН (Tab)"
+horizontal_alignment = 0
+theme_override_font_sizes = {"font_size": 24}
+theme_override_colors = {"font_color": Color(0.4, 0.8, 1, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 1}
+
+[node name="Step4Text" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox/Step4" unique_id=18]
+text = "Кофейные зёрна (8₽) — +3 порции кофе\nЧайные листья (6₽) — +3 порции чая\nКорм для кота (5₽) — +1 корм\nУлучшение кофемашины (15₽) — кофе готовится 3с вместо 5с (одноразово)\nЛежанка для кота (12₽) — настроение восстанавливается само (одноразово)\n\n⚠️ Денег мало — не купишь всё сразу! Выбирай стратегию."
+horizontal_alignment = 0
+theme_override_font_sizes = {"font_size": 18}
+theme_override_colors = {"font_color": Color(0.9, 0.9, 0.9, 1)}
+
+[node name="Step5" type="PanelContainer" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox" unique_id=19]
+custom_minimum_size = Vector2(0, 100)
+
+[node name="Step5Title" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox/Step5" unique_id=20]
+text = "5. СОБЫТИЕ НАПЛЫВА (через 5 минут)"
+horizontal_alignment = 0
+theme_override_font_sizes = {"font_size": 24}
+theme_override_colors = {"font_color": Color(1, 0.4, 0.4, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 1}
+
+[node name="Step5Text" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentVBox/Step5" unique_id=21]
+text = "Примерно на 5-й минуте начнется наплыв посетителей, которые в основном заказывают ЧАЙ.\nЗаготовьте чай заранее! Улучшение кофемашины не поможет — нужен чай."
+horizontal_alignment = 0
+theme_override_font_sizes = {"font_size": 18}
+theme_override_colors = {"font_color": Color(1, 0.8, 0.8, 1)}
+
+[node name="CloseButton" type="Button" parent="Panel/VBoxContainer" unique_id=22]
+text = "Понятно, начать игру!"
+custom_minimum_size = Vector2(250, 50)
+theme_override_font_sizes = {"font_size": 22}
+theme_override_colors = {"font_color": Color(1, 1, 1, 1)}

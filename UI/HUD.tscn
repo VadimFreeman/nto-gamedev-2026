@@ -1,0 +1,187 @@
+[gd_scene format=3 uid="uid://hud_scene"]
+
+[ext_resource type="Script" path="res://Scripts/HUD.gd" id="1_hud_script"]
+
+[node name="HUD" type="Control" unique_id=1]
+script = ExtResource("1_hud_script")
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="TopBar" type="HBoxContainer" parent="." unique_id=2]
+layout_mode = 2
+anchors_preset = 9
+offset_left = 20
+offset_top = 20
+offset_right = -20
+
+[node name="MoneyContainer" type="HBoxContainer" parent="TopBar" unique_id=3]
+custom_minimum_size = Vector2(150, 40)
+
+[node name="MoneyIcon" type="TextureRect" parent="TopBar/MoneyContainer" unique_id=4]
+custom_minimum_size = Vector2(32, 32)
+
+[node name="MoneyLabel" type="Label" parent="TopBar/MoneyContainer" unique_id=5]
+text = "25"
+horizontal_alignment = 0
+vertical_alignment = 1
+custom_minimum_size = Vector2(80, 40)
+theme_override_font_sizes = {"font_size": 28}
+theme_override_colors = {"font_color": Color(1, 0.9, 0.2, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="DayContainer" type="HBoxContainer" parent="TopBar" unique_id=6]
+custom_minimum_size = Vector2(120, 40)
+
+[node name="DayIcon" type="TextureRect" parent="TopBar/DayContainer" unique_id=7]
+custom_minimum_size = Vector2(32, 32)
+
+[node name="DayLabel" type="Label" parent="TopBar/DayContainer" unique_id=8]
+text = "День 1"
+horizontal_alignment = 0
+vertical_alignment = 1
+custom_minimum_size = Vector2(80, 40)
+theme_override_font_sizes = {"font_size": 24}
+theme_override_colors = {"font_color": Color(1, 1, 1, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="CatMoodContainer" type="HBoxContainer" parent="TopBar" unique_id=9]
+custom_minimum_size = Vector2(200, 40)
+
+[node name="CatMoodLabel" type="Label" parent="TopBar/CatMoodContainer" unique_id=10]
+text = "Настроение Пончика: 70"
+horizontal_alignment = 0
+vertical_alignment = 1
+custom_minimum_size = Vector2(200, 40)
+theme_override_font_sizes = {"font_size": 22}
+theme_override_colors = {"font_color": Color(0.2, 0.8, 0.2, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="StockBar" type="HBoxContainer" parent="." unique_id=11]
+layout_mode = 2
+anchors_preset = 12
+offset_left = 20
+offset_top = 80
+offset_right = -20
+
+[node name="CoffeeStock" type="HBoxContainer" parent="StockBar" unique_id=12]
+custom_minimum_size = Vector2(180, 50)
+
+[node name="CoffeeIcon" type="TextureRect" parent="StockBar/CoffeeStock" unique_id=13]
+custom_minimum_size = Vector2(40, 40)
+
+[node name="CoffeeLabel" type="Label" parent="StockBar/CoffeeStock" unique_id=14]
+text = "Кофе: 3"
+horizontal_alignment = 0
+vertical_alignment = 1
+custom_minimum_size = Vector2(120, 40)
+theme_override_font_sizes = {"font_size": 22}
+theme_override_colors = {"font_color": Color(0.8, 0.5, 0.2, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="TeaStock" type="HBoxContainer" parent="StockBar" unique_id=15]
+custom_minimum_size = Vector2(180, 50)
+
+[node name="TeaIcon" type="TextureRect" parent="StockBar/TeaStock" unique_id=16]
+custom_minimum_size = Vector2(40, 40)
+
+[node name="TeaLabel" type="Label" parent="StockBar/TeaStock" unique_id=17]
+text = "Чай: 3"
+horizontal_alignment = 0
+vertical_alignment = 1
+custom_minimum_size = Vector2(120, 40)
+theme_override_font_sizes = {"font_size": 22}
+theme_override_colors = {"font_color": Color(0.2, 0.7, 0.2, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="CatFoodStock" type="HBoxContainer" parent="StockBar" unique_id=18]
+custom_minimum_size = Vector2(200, 50)
+
+[node name="CatFoodIcon" type="TextureRect" parent="StockBar/CatFoodStock" unique_id=19]
+custom_minimum_size = Vector2(40, 40)
+
+[node name="CatFoodLabel" type="Label" parent="StockBar/CatFoodStock" unique_id=20]
+text = "Корм для кота: 3"
+horizontal_alignment = 0
+vertical_alignment = 1
+custom_minimum_size = Vector2(150, 40)
+theme_override_font_sizes = {"font_size": 22}
+theme_override_colors = {"font_color": Color(0.9, 0.6, 0.2, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="PrepProgress" type="VBoxContainer" parent="." unique_id=21]
+layout_mode = 2
+anchors_preset = 13
+offset_bottom = -100
+offset_left = 20
+custom_minimum_size = Vector2(250, 80)
+visible = false
+
+[node name="PrepLabel" type="Label" parent="PrepProgress" unique_id=22]
+text = "Приготовление..."
+horizontal_alignment = 1
+theme_override_font_sizes = {"font_size": 20}
+theme_override_colors = {"font_color": Color(1, 1, 1, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="PrepProgressBar" type="ProgressBar" parent="PrepProgress" unique_id=23]
+custom_minimum_size = Vector2(250, 30)
+max_value = 1.0
+
+[node name="PrepTimer" type="Label" parent="PrepProgress" unique_id=24]
+text = "5.0с"
+horizontal_alignment = 1
+theme_override_font_sizes = {"font_size": 18}
+theme_override_colors = {"font_color": Color(1, 1, 0.5, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="DrinkReadyIndicator" type="HBoxContainer" parent="." unique_id=25]
+layout_mode = 2
+anchors_preset = 13
+offset_bottom = -50
+offset_left = 20
+visible = false
+
+[node name="ReadyIcon" type="TextureRect" parent="DrinkReadyIndicator" unique_id=26]
+custom_minimum_size = Vector2(48, 48)
+
+[node name="ReadyLabel" type="Label" parent="DrinkReadyIndicator" unique_id=27]
+text = "Напиток готов! Нажмите ЛКМ на клиента"
+horizontal_alignment = 0
+vertical_alignment = 1
+custom_minimum_size = Vector2(300, 48)
+theme_override_font_sizes = {"font_size": 20}
+theme_override_colors = {"font_color": Color(0.2, 1, 0.2, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="InteractionHint" type="Label" parent="." unique_id=28]
+layout_mode = 2
+anchors_preset = 8
+offset_bottom = -80
+offset_left = 20
+offset_right = -20
+text = "WASD — движение, ЛКМ — взаимодействие, ПКМ — мышь, Tab — магазин, Esc — пауза"
+horizontal_alignment = 1
+theme_override_font_sizes = {"font_size": 16}
+theme_override_colors = {"font_color": Color(0.8, 0.8, 0.8, 0.8), "font_outline_color": Color(0, 0, 0, 0.8)}
+theme_override_constants = {"outline_size": 1}
+
+[node name="RushIndicator" type="HBoxContainer" parent="." unique_id=29]
+layout_mode = 2
+anchors_preset = 10
+offset_top = 70
+offset_right = -20
+visible = false
+
+[node name="RushLabel" type="Label" parent="RushIndicator" unique_id=30]
+text = "🌊 НАПЛЫВ ПОСЕТИТЕЛЕЙ! 🌊"
+horizontal_alignment = 1
+theme_override_font_sizes = {"font_size": 28}
+theme_override_colors = {"font_color": Color(1, 0.3, 0.3, 1), "font_outline_color": Color(0, 0, 0, 1)}
+theme_override_constants = {"outline_size": 3}
+
+[node name="Notifications" type="VBoxContainer" parent="." unique_id=31]
+layout_mode = 2
+anchors_preset = 9
+offset_top = 140
+offset_right = -20
+custom_minimum_size = Vector2(350, 0)

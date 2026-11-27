@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://main_menu_scene"]
+
+[ext_resource type="Script" path="res://Scripts/MainMenu.gd" id="1_main_menu"]
+
+[node name="MainMenu" type="Control" unique_id=1]
+script = ExtResource("1_main_menu")
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Background" type="ColorRect" parent="." unique_id=2]
+layout_mode = 3
+anchors_preset = 15
+color = Color(0.1, 0.08, 0.12, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=4]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=5]
+custom_minimum_size = Vector2(500, 0)
+
+[node name="Logo" type="Label" parent="CenterContainer/VBoxContainer" unique_id=6]
+text = "PURRfect Cafe"
+horizontal_alignment = 1
+custom_minimum_size = Vector2(0, 100)
+theme_override_font_sizes = {"font_size": 64}
+theme_override_colors = {"font_color": Color(1, 0.9, 0.4, 1), "font_outline_color": Color(0.4, 0.2, 0.1, 1)}
+theme_override_constants = {"outline_size": 4}
+
+[node name="Subtitle" type="Label" parent="CenterContainer/VBoxContainer" unique_id=7]
+text = "Уютный симулятор кафе с котом Пончиком"
+horizontal_alignment = 1
+custom_minimum_size = Vector2(0, 40)
+theme_override_font_sizes = {"font_size": 24}
+theme_override_colors = {"font_color": Color(0.8, 0.7, 0.9, 1), "font_outline_color": Color(0.1, 0.1, 0.2, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="CatDecoration" type="TextureRect" parent="CenterContainer/VBoxContainer" unique_id=8]
+custom_minimum_size = Vector2(120, 120)
+horizontal_alignment = 1
+
+[node name="ButtonsVBox" type="VBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=9]
+custom_minimum_size = Vector2(300, 0)
+
+[node name="StartButton" type="Button" parent="CenterContainer/VBoxContainer/ButtonsVBox" unique_id=10]
+text = "Новая игра"
+custom_minimum_size = Vector2(300, 70)
+theme_override_font_sizes = {"font_size": 28}
+theme_override_colors = {"font_color": Color(1, 1, 1, 1)}
+
+[node name="ContinueButton" type="Button" parent="CenterContainer/VBoxContainer/ButtonsVBox" unique_id=11]
+text = "Продолжить"
+custom_minimum_size = Vector2(300, 70)
+theme_override_font_sizes = {"font_size": 28}
+disabled = true
+
+[node name="TutorialButton" type="Button" parent="CenterContainer/VBoxContainer/ButtonsVBox" unique_id=12]
+text = "Обучение"
+custom_minimum_size = Vector2(300, 70)
+theme_override_font_sizes = {"font_size": 28}
+
+[node name="CreditsButton" type="Button" parent="CenterContainer/VBoxContainer/ButtonsVBox" unique_id=13]
+text = "О проекте"
+custom_minimum_size = Vector2(300, 70)
+theme_override_font_sizes = {"font_size": 28}
+
+[node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer/ButtonsVBox" unique_id=14]
+text = "Выход"
+custom_minimum_size = Vector2(300, 70)
+theme_override_font_sizes = {"font_size": 28}
+
+[node name="VersionLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=15]
+text = "НТО РКИ 26-27 | v1.0"
+horizontal_alignment = 1
+custom_minimum_size = Vector2(0, 40)
+theme_override_font_sizes = {"font_size": 14}
+theme_override_colors = {"font_color": Color(0.5, 0.5, 0.6, 1)}
+
+[node name="CreditsPopup" type="PopupPanel" parent="." unique_id=16]
+size = Vector2(500, 400)
+visible = false
+
+[node name="CreditsPanel" type="PanelContainer" parent="CreditsPopup" unique_id=17]
+layout_mode = 3
+anchors_preset = 15
+offset_left = 10
+offset_top = 10
+offset_right = -10
+offset_bottom = -10
+
+[node name="CreditsVBox" type="VBoxContainer" parent="CreditsPopup/CreditsPanel" unique_id=18]
+
+[node name="CreditsTitle" type="Label" parent="CreditsPopup/CreditsPanel/CreditsVBox" unique_id=19]
+text = "О ПРОЕКТЕ"
+horizontal_alignment = 1
+custom_minimum_size = Vector2(0, 60)
+theme_override_font_sizes = {"font_size": 32}
+theme_override_colors = {"font_color": Color(1, 0.9, 0.3, 1), "font_outline_color": Color(0.2, 0.1, 0, 1)}
+theme_override_constants = {"outline_size": 2}
+
+[node name="CreditsText" type="Label" parent="CreditsPopup/CreditsPanel/CreditsVBox" unique_id=20]
+text = "PURRfect Cafe — игра для НТО (Национальная технологическая олимпиада)\nРКИ 2026-2027, Второй этап\n\nДвижок: Godot 4.7\nЯзык: GDScript\nПлатформа: Windows\n\nАвтор: Участник олимпиады\n\nАссеты:\n• Cafe — Sketchfab (CC-BY)\n• Cat (Vasiliy) — Sketchfab (CC-BY)\n• Coffee cups — Sketchfab (CC-BY)\n• Остальные модели — созданы самостоятельно\n\nМузыка и звуки: открытые библиотеки (CC0)\n\nУдачи на защите! 🐱☕"
+horizontal_alignment = 1
+theme_override_font_sizes = {"font_size": 18}
+theme_override_colors = {"font_color": Color(0.9, 0.9, 0.9, 1)}
+
+[node name="CreditsClose" type="Button" parent="CreditsPopup/CreditsPanel/CreditsVBox" unique_id=21]
+text = "Закрыть"
+custom_minimum_size = Vector2(150, 40)
+horizontal_alignment = 1
+theme_override_font_sizes = {"font_size": 20}
